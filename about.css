@@ -1,0 +1,77 @@
+h1{
+			color: red;
+			font-size: px;
+			text-align: center;
+			background-color: lightgray;
+			margin-top: 10px;
+		
+			
+	
+		}
+		h5{
+			text-align: center;
+            	font-size: 20px;
+            	font-style: italic;
+            	background: lightgray;
+         
+
+		}
+		
+
+		}
+		body{
+			 
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+
+            .b{
+            	text-align: center;
+            	font-size: 20px;
+            	font-style: italic;
+            }
+
+
+
+		
+
+			
+	
+body.dark-mode {
+    background-color: #121212;
+    color: white;
+}
+
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode p,
+body.dark-mode label {
+    color: white;
+}
+
+body.dark-mode .card {
+    background-color: #252525;
+    color: white;
+}
+
+body.dark-mode nav,
+body.dark-mode footer {
+    background-color: #000 !important;
+}
+
+body.dark-mode a {
+    color: #ffd700;
+}
+
+body.dark-mode input,
+body.dark-mode select {
+    background-color: #333;
+    color: white;
+    border: 1px solid white;
+}
+		    }
+		}
+				
+
+

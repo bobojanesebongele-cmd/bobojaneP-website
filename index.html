@@ -1,0 +1,419 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Explore Lesotho</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="home.css">
+</head>
+
+<body class="body">
+
+<!-- NAVIGATION BAR -->
+<header>
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top main-nav">
+    <div class="container">
+
+        <a class="navbar-brand logo" href="index.html">
+            🇱🇸 EXPLORE LESOTHO
+        </a>
+
+        <button class="navbar-toggler" type="button"
+        data-bs-toggle="collapse" data-bs-target="#nav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="nav">
+
+            <ul class="navbar-nav me-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="About.html">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="Service.html">Services</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="Gallery.html">Gallery</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contacts</a>
+                </li>
+            </ul>
+
+        
+            <form class="d-flex me-2" onsubmit="doSearch(event)">
+                <input id="navSearch" class="form-control me-2"
+                type="search" placeholder="Search Katse, Sani...">
+
+                <button class="btn btn-warning" type="submit">
+                    Search
+                </button>
+            </form>
+
+            
+            <button onclick="DarkMode()">Dark Mode</button>
+
+        </div>
+    </div>
+</nav>
+</header>
+
+<section class="hero">
+
+    <img src="i.jpg" class="hero-img"
+    width="100%" height="400px" alt="Lesotho Mountains">
+
+    <div class="hero-text">
+        <h1>ENJOY THE TRAVEL</h1>
+
+        <p>
+            Get unforgettable pleasure with us
+            and create beautiful moments in Lesotho.
+        </p>
+
+        <a href="Service.html" class="btn btn-warning btn-lg">
+            Explore Services
+        </a>
+
+        <a href="Gallery.html" class="btn btn-outline-light btn-lg">
+            View Gallery
+        </a>
+    </div>
+</section>
+
+
+<section class="container py-5">
+
+    <h2>Welcome to Explore Lesotho - Kingdom in the Sky</h2>
+
+    <p>
+        Lesotho is the only country in the world where the entire
+        country is above 1000m. It is surrounded by South Africa
+        and was founded by King Moshoeshoe I in 1824 at Thaba-Bosiu.
+        We help tourists discover mountains, culture, adventure
+        and accommodation - from Katse Dam to Sani Pass to Afriski.
+    </p>
+
+
+    <div class="row g-3 text-center">
+
+        <div class="col-md-3">
+            <div class="card p-3">
+                <img src="c.jpg" height="250px" alt="Lesotho scenery">
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card p-3">
+                <img src="hat.jpg" height="250px" alt="Basotho culture">
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card p-3">
+                <img src="mount.jpg" height="250px" width="100%" alt="Lesotho mountains">
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card p-3">
+                <img src="horse.jpg" height="250px" alt="Pony trekking">
+            </div>
+        </div>
+
+    </div>
+
+
+    <h2 class="mt-5">Why Choose Lesotho?</h2>
+
+    <div class="row g-3">
+
+        <div class="col-md-4">
+            <div class="card p-3">
+                <h5>Mountains & Adventure</h5>
+                <p>Hiking, pony trekking, skiing at Afriski and 4x4 Sani Pass.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card p-3">
+                <h5>Basotho Culture</h5>
+                <p>Blankets, mokorotlo, traditional villages and dances.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card p-3">
+                <h5>Dams & Waterfalls</h5>
+                <p>Katse Dam, Mohale Dam and Maletsunyane Waterfall.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <h2 class="mt-5">Top Destinations - Search & Filter</h2>
+
+    <div class="row g-2 mb-3">
+
+        <div class="col-md-6">
+            <input type="text" id="searchInput"
+            class="form-control"
+            placeholder="Search destination e.g. Katse">
+        </div>
+
+        <div class="col-md-6">
+            <select id="filterSelect" class="form-select">
+
+                <option value="All">All Categories</option>
+                <option value="Mountains">Mountains</option>
+                <option value="Culture">Culture</option>
+                <option value="Adventure">Adventure</option>
+                <option value="Nature">Nature</option>
+
+            </select>
+        </div>
+
+    </div>
+
+    <div id="destGrid" class="row g-3">
+
+        <div class="col-md-4 destination-card"
+        data-title="Katse Dam"
+        data-type="Nature">
+
+            <div class="card p-3">
+                <img src="katse.jpg" class="img-fluid"
+                alt="Katse Dam">
+
+                <h5 class="mt-2">Katse Dam</h5>
+                <p>Discover the beautiful Katse Dam and its surroundings.</p>
+            </div>
+        </div>
+
+
+        <div class="col-md-4 destination-card"
+        data-title="Sani Pass"
+        data-type="Adventure">
+
+            <div class="card p-3">
+                <img src="g.jpg" class="img-fluid"
+                alt="Sani Pass">
+
+                <h5 class="mt-2">Sani Pass</h5>
+                <p>Experience an exciting mountain adventure.</p>
+            </div>
+        </div>
+
+
+        <div class="col-md-4 destination-card"
+        data-title="Thaba Bosiu"
+        data-type="Culture">
+
+            <div class="card p-3">
+                <img src="mount.jpg" class="img-fluid"
+                alt="Thaba Bosiu">
+
+                <h5 class="mt-2">Thaba Bosiu</h5>
+                <p>Discover the history of the Basotho nation.</p>
+            </div>
+        </div>
+
+
+        <div class="col-md-4 destination-card"
+        data-title="Afriski"
+        data-type="Mountains">
+
+            <div class="card p-3">
+                <img src="lehloa.jpg" class="img-fluid"
+                alt="Afriski">
+
+                <h5 class="mt-2">Afriski</h5>
+                <p>Enjoy skiing and snow activities in Lesotho.</p>
+            </div>
+        </div>
+
+
+        <div class="col-md-4 destination-card"
+        data-title="Maletsunyane Waterfall"
+        data-type="Nature">
+
+            <div class="card p-3">
+                <img src="male.jpg" class="img-fluid"
+                alt="Maletsunyane Waterfall">
+
+                <h5 class="mt-2">Maletsunyane Waterfall</h5>
+                <p>Visit one of Lesotho's beautiful natural attractions.</p>
+            </div>
+        </div>
+
+
+        <div class="col-md-4 destination-card"
+        data-title="Pony Trekking"
+        data-type="Adventure">
+
+            <div class="card p-3">
+                <img src="horse.jpg" class="img-fluid"
+                alt="Pony Trekking">
+
+                <h5 class="mt-2">Pony Trekking</h5>
+                <p>Explore the mountains on a traditional Basotho pony.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <p id="noResults" class="text-danger mt-3" style="display:none;">
+        No destinations found. Please try another search.
+    </p>
+
+
+    
+    <div class="card p-4 mt-5 text-center">
+
+        <h3>Ready to Visit?</h3>
+
+        <p>Register, book your stay and explore Lesotho with us.</p>
+
+        <a href="contact.html" class="btn btn-success">
+            Register & Book Now
+        </a>
+
+        <a href="About.html" class="btn btn-outline-primary mt-2">
+            Learn About Lesotho
+        </a>
+
+    </div>
+
+</section>
+
+
+<footer class="main-footer text-center py-4 bg-danger">
+
+    <p>
+        <a href="index.html">Home</a> |
+        <a href="About.html">About</a> |
+        <a href="Service.html">Services</a> |
+        <a href="Gallery.html">Gallery</a> |
+        <a href="contact.html">Contacts</a>
+    </p>
+
+    <p>
+        Visit our webpages for more info<br>
+        Tel: +266 20786 / Contact: +266 57305382<br>
+        Email: info@explorelesotho.ls | Maseru, Lesotho
+    </p>
+
+    <p>© 2026 Explore Lesotho. All Rights Reserved.</p>
+
+</footer>
+
+
+<script>
+
+
+function DarkMode() {
+    document.body.classList.toggle("dark-mode");
+
+    if (document.body.classList.contains("dark-mode")) {
+        localStorage.setItem("darkMode", "on");
+    } else {
+        localStorage.setItem("darkMode", "off");
+    }
+}
+
+document.addEventListener("DOMContentLoaded", function () {
+    if (localStorage.getItem("darkMode") === "on") {
+        document.body.classList.add("dark-mode");
+    }
+});
+
+
+
+function filterDestinations() {
+
+    let searchText = document.getElementById("searchInput").value.toLowerCase();
+
+    let selectedType = document.getElementById("filterSelect").value;
+
+    let allCards = document.querySelectorAll(".destination-card");
+
+    let count = 0;
+
+    for (let i = 0; i < allCards.length; i++) {
+
+        let title = allCards[i].getAttribute("data-title").toLowerCase();
+
+        let type = allCards[i].getAttribute("data-type");
+
+        let matchSearch = title.includes(searchText);
+
+        let matchType = (selectedType == "All" || type == selectedType);
+
+        if (matchSearch && matchType) {
+
+            allCards[i].style.display = "block";
+
+            count++;
+
+        } else {
+
+            allCards[i].style.display = "none";
+
+        }
+
+    }
+
+    if (count == 0) {
+        document.getElementById("noResults").style.display = "block";
+    } else {
+        document.getElementById("noResults").style.display = "none";
+    }
+
+}
+
+
+document.getElementById("searchInput").addEventListener("keyup", filterDestinations);
+
+
+
+document.getElementById("filterSelect").addEventListener("change", filterDestinations);
+
+
+
+function doSearch(event) {
+
+    event.preventDefault();
+
+    let searchText = document.getElementById("navSearch").value;
+
+    document.getElementById("searchInput").value = searchText;
+
+    filterDestinations();
+
+    document.getElementById("destGrid").scrollIntoView({
+        behavior: "smooth"
+    });
+
+}
+
+</script>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

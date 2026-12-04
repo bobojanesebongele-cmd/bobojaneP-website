@@ -1,0 +1,263 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Lesotho - Gallery</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="gallery.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark fixed-top main-nav">
+            <div class="container">
+                <a class="navbar-brand logo" href="index.html">🇱🇸 EXPLORE LESOTHO</a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="nav">
+                    <ul class="navbar-nav me-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Home</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="About.html">About</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="Service.html">Services</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="Gallery.html">Gallery</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contacts</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <img src="i.jpg" height="400px" width="100%" class="hero-img" alt="Lesotho Mountains">
+
+        <div class="hero-text">
+            <h1 style="font-size:3rem;font-weight:900">Explore the beauty of Lesotho</h1>
+
+            <p style="font-size:1.3rem">
+                Look at the pictures of people who have been here and the beauty of Lesotho
+            </p>
+        </div>
+    </section>
+
+    <div class="container">
+
+        <div id="activityDetails">
+            <img src="hat.jpg" width="300px" height="300px" alt="Lesotho scenery">
+            <img src="horse.jpg" width="300px" height="300px" alt="Horse riding">
+            <img src="board.jpg" width="300px" height="300px" alt="Adventure activity">
+            <img src="g.jpg" width="300px" height="300px" alt="Lesotho scenery">
+            <img src="b.jpg" width="300px" height="300px" alt="Lesotho scenery">
+            <img src="c.jpg" width="300px" height="300px" alt="Lesotho scenery">
+            <img src="d.jpg" width="300px" height="300px" alt="Lesotho scenery">
+            <img src="e.jpg" width="300px" height="300px" alt="Lesotho scenery">
+
+            <hr>
+
+            <h2>Picture Gallery</h2>
+
+            <p>Discover the beauty of Lesotho — mountains, culture, and adventure</p>
+
+            <img id="mainImage" src="a.jpg" onclick="openModal()" alt="Gallery picture">
+
+            <br><br>
+
+            <button class="btn-prev" onclick="prevImage()">Previous</button>
+
+            <span id="photoCount" style="margin: 0 15px;">Photo 1 of 12</span>
+
+            <button class="btn-next" onclick="nextImage()">Next</button>
+
+            <br><br>
+
+            <h3 style="text-align:left;">Browse Photos</h3>
+
+            <div class="gallery-row">
+
+                <div class="thumb-card" onclick="showImage(0)">
+                    <img src="a.jpg" alt="Gallery photo 1">
+                </div>
+
+                <div class="thumb-card" onclick="showImage(1)">
+                    <img src="b.jpg" alt="Gallery photo 2">
+                </div>
+
+                <div class="thumb-card" onclick="showImage(2)">
+                    <img src="c.jpg" alt="Gallery photo 3">
+                </div>
+
+                <div class="thumb-card" onclick="showImage(3)">
+                    <img src="d.jpg" alt="Gallery photo 4">
+                </div>
+
+                <div class="thumb-card" onclick="showImage(4)">
+                    <img src="maliba.jpg" alt="Maliba Lodge">
+                </div>
+
+                <div class="thumb-card" onclick="showImage(5)">
+                    <img src="bedding.jpg" alt="Accommodation">
+                </div>
+
+                <div class="thumb-card" onclick="showImage(6)">
+                    <img src="lehloa.jpg" alt="Lesotho scenery">
+                </div>
+
+                <div class="thumb-card" onclick="showImage(7)">
+                    <img src="male.jpg" alt="Lesotho scenery">
+                </div>
+
+                <div class="thumb-card" onclick="showImage(8)">
+                    <img src="f.jpg" alt="Gallery photo 9">
+                </div>
+
+                <div class="thumb-card" onclick="showImage(9)">
+                    <img src="g.jpg" alt="Gallery photo 10">
+                </div>
+
+                <div class="thumb-card" onclick="showImage(10)">
+                    <img src="h.jpg" alt="Gallery photo 11">
+                </div>
+
+                <div class="thumb-card" onclick="showImage(11)">
+                    <img src="i.jpg" alt="Gallery photo 12">
+                </div>
+
+            </div>
+
+            <div id="myModal">
+                <span onclick="closeModal()" style="color:white; font-size:40px; cursor:pointer; position:absolute; top:10px; right:30px;">
+                    &times; Close
+                </span>
+
+                <br>
+
+                <img id="modalImage" src="male.jpg" width="700" style="border-radius:10px;" alt="Enlarged gallery picture">
+
+                <br><br>
+
+                <button onclick="prevImage()">Previous</button>
+                <button onclick="nextImage()">Next</button>
+            </div>
+
+        </div>
+    </div>
+
+    <script>
+        var images = [
+            "a.jpg",
+            "b.jpg",
+            "c.jpg",
+            "d.jpg",
+            "maliba.jpg",
+            "bedding.jpg",
+            "lehloa.jpg",
+            "male.jpg",
+            "f.jpg",
+            "g.jpg",
+            "h.jpg",
+            "i.jpg"
+        ];
+
+        var current = 0;
+
+        function updateGallery() {
+            document.getElementById("mainImage").src = images[current];
+            document.getElementById("modalImage").src = images[current];
+            document.getElementById("photoCount").innerHTML =
+                "Photo " + (current + 1) + " of " + images.length;
+        }
+
+        function showImage(index) {
+            current = index;
+            updateGallery();
+        }
+
+        function nextImage() {
+            current++;
+
+            if (current >= images.length) {
+                current = 0;
+            }
+
+            updateGallery();
+        }
+
+        function prevImage() {
+            current--;
+
+            if (current < 0) {
+                current = images.length - 1;
+            }
+
+            updateGallery();
+        }
+
+        function openModal() {
+            document.getElementById("modalImage").src = images[current];
+            document.getElementById("myModal").style.display = "block";
+        }
+
+        function closeModal() {
+            document.getElementById("myModal").style.display = "none";
+        }
+
+        function DarkMode() {
+            document.body.classList.toggle("dark-mode");
+
+            if (document.body.classList.contains("dark-mode")) {
+                localStorage.setItem("darkMode", "on");
+            } else {
+                localStorage.setItem("darkMode", "off");
+            }
+        }
+
+        document.addEventListener("DOMContentLoaded", function () {
+            if (localStorage.getItem("darkMode") === "on") {
+                document.body.classList.add("dark-mode");
+            }
+        });
+    </script>
+
+    <footer class="main-footer text-center py-4 bg-danger" >
+
+        <p>
+            <a href="index.html">Home</a> |
+            <a href="About.html">About</a> |
+            <a href="Service.html">Services</a> |
+            <a href="Gallery.html">Gallery</a> |
+            <a href="contact.html">Contacts</a>
+        </p>
+
+        <p>
+            Visit our webpages for more info<br>
+            Tel: +2200786 / Contact: +26657305382<br>
+            Email: info@explorelesotho.ls | Maseru, Lesotho
+        </p>
+
+        <p>© 2026 Explore Lesotho. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
